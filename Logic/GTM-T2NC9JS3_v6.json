@@ -1,0 +1,397 @@
+{
+    "exportFormatVersion": 2,
+    "exportTime": "2026-04-29 07:46:28",
+    "containerVersion": {
+        "path": "accounts/6345077022/containers/246769141/versions/6",
+        "accountId": "6345077022",
+        "containerId": "246769141",
+        "containerVersionId": "6",
+        "container": {
+            "path": "accounts/6345077022/containers/246769141",
+            "accountId": "6345077022",
+            "containerId": "246769141",
+            "name": "SaaS Demo Site",
+            "publicId": "GTM-T2NC9JS3",
+            "usageContext": [
+                "WEB"
+            ],
+            "fingerprint": "1773900586681",
+            "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/6345077022/containers/246769141/workspaces?apiLink=container",
+            "features": {
+                "supportUserPermissions": true,
+                "supportEnvironments": true,
+                "supportWorkspaces": true,
+                "supportGtagConfigs": false,
+                "supportBuiltInVariables": true,
+                "supportClients": false,
+                "supportFolders": true,
+                "supportTags": true,
+                "supportTemplates": true,
+                "supportTriggers": true,
+                "supportVariables": true,
+                "supportVersions": true,
+                "supportZones": true,
+                "supportTransformations": false
+            },
+            "tagIds": [
+                "GTM-T2NC9JS3"
+            ]
+        },
+        "tag": [
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "tagId": "4",
+                "name": "GA4 Event - CTA Click",
+                "type": "gaawe",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "sendEcommerceData",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "eventName",
+                        "value": "cta_click"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "measurementIdOverride",
+                        "value": "G-8DL6K9R7GB"
+                    }
+                ],
+                "fingerprint": "1773912917216",
+                "firingTriggerId": [
+                    "3"
+                ],
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "tagId": "11",
+                "name": "GA4 Event - Lead Generated",
+                "type": "gaawe",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "sendEcommerceData",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "eventName",
+                        "value": "generate_lead"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "measurementIdOverride",
+                        "value": "G-8DL6K9R7GB"
+                    }
+                ],
+                "fingerprint": "1777359044231",
+                "firingTriggerId": [
+                    "10"
+                ],
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "tagId": "12",
+                "name": "GA4 - Base Config",
+                "type": "googtag",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "tagId",
+                        "value": "G-8DL6K9R7GB"
+                    }
+                ],
+                "fingerprint": "1777359870522",
+                "firingTriggerId": [
+                    "2147479553"
+                ],
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "tagId": "14",
+                "name": "GA4 Event - Basic Plan Click",
+                "type": "gaawe",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "sendEcommerceData",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "eventName",
+                        "value": "select_basic_plan"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "measurementIdOverride",
+                        "value": "G-8DL6K9R7GB"
+                    }
+                ],
+                "fingerprint": "1777376912208",
+                "firingTriggerId": [
+                    "13"
+                ],
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "tagId": "16",
+                "name": "GA4 Event - Pro Plan Click",
+                "type": "gaawe",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "sendEcommerceData",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "eventName",
+                        "value": "select_pro_plan"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "measurementIdOverride",
+                        "value": "G-8DL6K9R7GB"
+                    }
+                ],
+                "fingerprint": "1777377019030",
+                "firingTriggerId": [
+                    "15"
+                ],
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            }
+        ],
+        "trigger": [
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "triggerId": "3",
+                "name": "Click - CTA Button",
+                "type": "CLICK",
+                "filter": [
+                    {
+                        "type": "EQUALS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click ID}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "cta-btn"
+                            }
+                        ]
+                    }
+                ],
+                "fingerprint": "1773911751522"
+            },
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "triggerId": "8",
+                "name": "Click - Pricing Plans",
+                "type": "CLICK",
+                "filter": [
+                    {
+                        "type": "CONTAINS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click Classes}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "plan-select"
+                            }
+                        ]
+                    }
+                ],
+                "fingerprint": "1777358696877"
+            },
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "triggerId": "10",
+                "name": "Click - Lead Form Submit",
+                "type": "CLICK",
+                "filter": [
+                    {
+                        "type": "CONTAINS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click Text}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "Send Request"
+                            }
+                        ]
+                    }
+                ],
+                "fingerprint": "1777358867357"
+            },
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "triggerId": "13",
+                "name": "Click - Start Free Trial",
+                "type": "CLICK",
+                "filter": [
+                    {
+                        "type": "EQUALS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click Text}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "Start Free Trial"
+                            }
+                        ]
+                    }
+                ],
+                "fingerprint": "1777376903265"
+            },
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "triggerId": "15",
+                "name": "Click - Choose Pro",
+                "type": "CLICK",
+                "filter": [
+                    {
+                        "type": "EQUALS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click Text}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "Choose Pro"
+                            }
+                        ]
+                    }
+                ],
+                "fingerprint": "1777376983309"
+            }
+        ],
+        "builtInVariable": [
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "type": "PAGE_URL",
+                "name": "Page URL"
+            },
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "type": "PAGE_HOSTNAME",
+                "name": "Page Hostname"
+            },
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "type": "PAGE_PATH",
+                "name": "Page Path"
+            },
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "type": "REFERRER",
+                "name": "Referrer"
+            },
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "type": "EVENT",
+                "name": "Event"
+            },
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "type": "CLICK_CLASSES",
+                "name": "Click Classes"
+            },
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "type": "CLICK_ID",
+                "name": "Click ID"
+            },
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "type": "CLICK_TEXT",
+                "name": "Click Text"
+            }
+        ],
+        "fingerprint": "1777377031592",
+        "tagManagerUrl": "https://tagmanager.google.com/#/versions/accounts/6345077022/containers/246769141/versions/6?apiLink=version",
+        "customTemplate": [
+            {
+                "accountId": "6345077022",
+                "containerId": "246769141",
+                "templateId": "6",
+                "name": "Pro Analytics Event Validator",
+                "fingerprint": "1777056182273",
+                "templateData": "___INFO___\n\n{\n  \"type\": \"TAG\",\n  \"id\": \"cvt_temp_public_id\",\n  \"version\": 1,\n  \"securityGroups\": [],\n  \"displayName\": \"Pro Analytics Event Validator\",\n  \"brand\": {\n    \"id\": \"brand_dummy\",\n    \"displayName\": \"\"\n  },\n  \"description\": \"\",\n  \"containerContexts\": [\n    \"WEB\"\n  ]\n}\n\n\n___TEMPLATE_PARAMETERS___\n\n[\n  {\n    \"type\": \"TEXT\",\n    \"name\": \"leadValue\",\n    \"displayName\": \"Lead Value (Numeric)\",\n    \"simpleValueType\": true\n  }\n]\n\n\n___SANDBOXED_JS_FOR_WEB_TEMPLATE___\n\nconst log = require('logToConsole');\nconst makeNumber = require('makeNumber');\nconst getTimestamp = require('getTimestamp');\n\n// 1. Capture the input from the UI\nconst rawValue = data.leadValue;\n\n// 2. Technical Validation (The \"Engineer\" approach)\nlet finalValue = makeNumber(rawValue);\n\nif (finalValue === undefined) {\n  // This is your 'Redundancy/Good Enough Data' logic\n  log('SDR ALERT: Lead value is non-numeric. Defaulting to 0 for sanity.');\n  finalValue = 0;\n}\n\n// 3. Log it for the DebugView\nlog('--- SDR VALIDATION SUCCESS ---');\nlog('Event: generate_lead');\nlog('Validated Value: ' + finalValue);\nlog('Timestamp: ' + getTimestamp());\n\n// 4. Signal success to GTM\ndata.gtmOnSuccess();\n\n\n___WEB_PERMISSIONS___\n\n[\n  {\n    \"instance\": {\n      \"key\": {\n        \"publicId\": \"logging\",\n        \"versionId\": \"1\"\n      },\n      \"param\": [\n        {\n          \"key\": \"environments\",\n          \"value\": {\n            \"type\": 1,\n            \"string\": \"all\"\n          }\n        }\n      ]\n    },\n    \"clientAnnotations\": {\n      \"isEditedByUser\": true\n    },\n    \"isRequired\": true\n  }\n]\n\n\n___TESTS___\n\nscenarios: []\n\n\n___NOTES___\n\n\n\n\n"
+            }
+        ]
+    }
+}
